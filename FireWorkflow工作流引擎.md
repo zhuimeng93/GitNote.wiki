@@ -1,3 +1,7 @@
+##### [Home](https://github.com/zhuimeng93/GitNote/wiki/Home)
+
+----------------------------------------------------------
+
 # [FireWorkflow]()
 #### 组成部分：
 1. 模型（规定流程定义文件的各个元素及其相互作用关系）：org.fireflow.model
